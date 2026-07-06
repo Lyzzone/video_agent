@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+data/videos/*
+data/images/*
+data/frames/*
+outputs/video_results/*
+outputs/logs/*
+
+!data/videos/.gitkeep
+!data/images/.gitkeep
+!data/frames/.gitkeep
+!outputs/video_results/.gitkeep
+!outputs/logs/.gitkeep
+
